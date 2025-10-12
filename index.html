@@ -5,42 +5,64 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>James Bee — PURE 2025</title>
   <meta name="description" content="PURE 2025 project overview with video and downloadable PDF." />
-  <meta name="theme-color" content="#b0bec2" />
+  <meta name="theme-color" content="#0f172a" />
   <meta property="og:title" content="PURE 2025 — James Bee" />
   <meta property="og:description" content="Watch the overview video and download the PDF write‑up." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    :root { --bg:#b0bec2; --panel:#b0bec2; --muted:#475569; --text:#000000; --brand:#38bdf8; --brand-2:#a78bfa; --ring: rgba(56,189,248,.45); --border:#e2e8f0; --card:#ffffff; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg:#f8fafc; --panel:#ffffff; --text:#0f172a; --muted:#475569; --card:#ffffff; --border:#e2e8f0; }
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{margin:0; font:16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; color:var(--text);
-      background: var(--bg);
-    }
-    .container{max-width:900px; margin:0 auto; padding:24px}
-    header{position:sticky;top:0; backdrop-filter:blur(8px); background: var(--bg); border-bottom:1px solid var(--border); z-index:10}
-    nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
-    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit; font-weight:700}
-    .logo{width:28px; height:28px; border-radius:8px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); display:grid; place-items:center; color:#fff; font-size:18px; box-shadow:0 6px 24px rgba(56,189,248,.35)}
-    .links a{color:var(--muted); text-decoration:none; margin-left:18px; border-radius:10px; padding:8px 12px}
-    .links a:hover{color:var(--text); background: var(--bg); line-height:1.1; margin:0 0 8px}
-    p{margin:0 0 16px}
-    .tagline{color:var(--muted)}
-    .card{background: linear-gradient(180deg, color-mix(in oklab, var(--panel) 88%, transparent), var(--card)); border:1px solid var(--border); border-radius:16px; padding:16px; margin-top:18px}
-    .video-wrap{position:relative; width:100%; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000}
-    .video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-    .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
-    .btn{display:inline-flex; align-items:center; gap:8px; text-decoration:none; border:1px solid var(--border); padding:10px 14px; border-radius:12px; color:var(--text)}
-    .btn:hover{outline:3px solid var(--ring)}
-    .pill{display:inline-flex; gap:8px; align-items:center; font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid var(--border); color:var(--muted)}
-    footer{border-top:1px solid var(--border); color:var(--muted); padding:24px 0; margin-top:44px}
-    .grid{display:grid; grid-template-columns: 1fr; gap:16px}
-    .meta{display:flex; gap:10px; flex-wrap:wrap}
-  </style>
+  :root {
+    --bg:#f7f6f3;            /* warm off‑white page */
+    --panel:#ffffff;          /* panels/cards */
+    --section:#eef2f1;        /* light band sections */
+    --text:#1b1d1f;           /* main text */
+    --muted:#4b5563;          /* secondary text */
+    --accent:#0c9487;         /* teal accent like reference */
+    --accent-2:#0a7b70;       /* darker teal */
+    --header:#1f2937;         /* dark top bar */
+    --border:#e5e7eb;         /* light borders */
+    --ring: rgba(12,148,135,.25);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:var(--bg)}
+  .container{max-width:980px;margin:0 auto;padding:24px}
+
+  /* Header like a dark strip */
+  header{position:sticky;top:0;background:var(--header);border-bottom:1px solid #111;z-index:10}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;letter-spacing:.2px}
+  .logo{width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:#fff;font-size:16px}
+  .links a{color:#e5e7eb;text-decoration:none;margin-left:18px;padding:10px 6px;border-radius:6px}
+  .links a:hover{color:#fff;text-decoration:underline}
+
+  main{padding:48px 0}
+  h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 10px;color:var(--accent-2)}
+  .tagline{color:var(--muted);margin-bottom:12px}
+
+  /* Section bands to mimic reference */
+  .band{background:var(--section);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+
+  /* Cards/panels kept minimal */
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:16px;margin-top:18px}
+  .video-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000}
+  .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  /* Pills and meta */
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 2px}
+  .pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid var(--border);color:var(--muted);background:#fff}
+
+  /* Buttons styled like outlined teal boxes */
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:2px solid var(--accent);padding:10px 14px;border-radius:6px;color:var(--accent);font-weight:600}
+  .btn:hover{background:var(--accent);color:#fff}
+
+  h2{font-size:22px;margin:0 0 10px;color:var(--accent-2);letter-spacing:.3px;text-transform:uppercase}
+  p{margin:0 0 16px}
+
+  footer{border-top:1px solid var(--border);color:var(--muted);padding:24px 0;margin-top:44px;background:var(--section)}
+</style>
 </head>
 <body>
   <header>
