@@ -7,38 +7,45 @@
   <meta name="description" content="PURE 2025 project overview with video and downloadable PDF." />
   <meta name="theme-color" content="#0f172a" />
   <meta property="og:title" content="PURE 2025 — James Bee" />
-  <meta property="og:description" content="Watch the overview video and download the PDF write-up." />
+  <meta property="og:description" content="Watch the overview video and download the PDF write‑up." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    :root { --bg:#0b1020; --panel:#0f172a; --muted:#94a3b8; --text:#e2e8f0; --brand:#38bdf8; --brand-2:#a78bfa; --ring:rgba(56,189,248,.45); --border:#1e293b; --card:#0b1220; }
-    @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --panel:#fff; --text:#0f172a; --muted:#475569; --card:#fff; --border:#e2e8f0; } }
-    *{box-sizing:border-box} html,body{height:100%}
-    body{margin:0;font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);
+    :root {
+      --bg: #0b1020; --panel:#0f172a; --muted:#94a3b8; --text:#e2e8f0;
+      --brand:#38bdf8; --brand-2:#a78bfa; --ring: rgba(56,189,248,.45); --border:#1e293b; --card:#0b1220;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f8fafc; --panel:#ffffff; --text:#0f172a; --muted:#475569; --card:#ffffff; --border:#e2e8f0; }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font:16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; color:var(--text);
       background: radial-gradient(1200px 600px at 80% -10%, rgba(56,189,248,.15), transparent),
-                  radial-gradient(900px 500px at -10% 10%, rgba(167,139,250,.12), transparent), var(--bg);}
-    .container{max-width:900px;margin:0 auto;padding:24px}
-    header{position:sticky;top:0;backdrop-filter:blur(8px);background:color-mix(in oklab,var(--bg) 85%,transparent);border-bottom:1px solid var(--border);z-index:10}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-weight:700}
-    .logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:0 6px 24px rgba(56,189,248,.35)}
-    .links a{color:var(--muted);text-decoration:none;margin-left:18px;border-radius:10px;padding:8px 12px}
-    .links a:hover{color:var(--text);background:color-mix(in oklab,var(--panel) 80%,transparent)}
+                  radial-gradient(900px 500px at -10% 10%, rgba(167,139,250,.12), transparent), var(--bg);
+    }
+    .container{max-width:900px; margin:0 auto; padding:24px}
+    header{position:sticky;top:0; backdrop-filter:blur(8px); background: color-mix(in oklab, var(--bg) 85%, transparent); border-bottom:1px solid var(--border); z-index:10}
+    nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit; font-weight:700}
+    .logo{width:28px; height:28px; border-radius:8px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); display:grid; place-items:center; color:#fff; font-size:18px; box-shadow:0 6px 24px rgba(56,189,248,.35)}
+    .links a{color:var(--muted); text-decoration:none; margin-left:18px; border-radius:10px; padding:8px 12px}
+    .links a:hover{color:var(--text); background: color-mix(in oklab, var(--panel) 80%, transparent)}
     main{padding:42px 0}
-    h1{font-size:clamp(28px,5.5vw,44px);line-height:1.1;margin:0 0 8px}
+    h1{font-size: clamp(28px, 5.5vw, 44px); line-height:1.1; margin:0 0 8px}
     p{margin:0 0 16px}
     .tagline{color:var(--muted)}
-    .card{background:linear-gradient(180deg,color-mix(in oklab,var(--panel) 88%,transparent),var(--card));border:1px solid var(--border);border-radius:16px;padding:16px;margin-top:18px}
-    .video-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#000}
-    .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-    .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--border);padding:10px 14px;border-radius:12px;color:var(--text)}
+    .card{background: linear-gradient(180deg, color-mix(in oklab, var(--panel) 88%, transparent), var(--card)); border:1px solid var(--border); border-radius:16px; padding:16px; margin-top:18px}
+    .video-wrap{position:relative; width:100%; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000}
+    .video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+    .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .btn{display:inline-flex; align-items:center; gap:8px; text-decoration:none; border:1px solid var(--border); padding:10px 14px; border-radius:12px; color:var(--text)}
     .btn:hover{outline:3px solid var(--ring)}
-    .pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid var(--border);color:var(--muted)}
-    footer{border-top:1px solid var(--border);color:var(--muted);padding:24px 0;margin-top:44px}
-    .grid{display:grid;grid-template-columns:1fr;gap:16px}
-    .meta{display:flex;gap:10px;flex-wrap:wrap}
+    .pill{display:inline-flex; gap:8px; align-items:center; font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid var(--border); color:var(--muted)}
+    footer{border-top:1px solid var(--border); color:var(--muted); padding:24px 0; margin-top:44px}
+    .grid{display:grid; grid-template-columns: 1fr; gap:16px}
+    .meta{display:flex; gap:10px; flex-wrap:wrap}
   </style>
 </head>
 <body>
@@ -53,7 +60,7 @@
 
   <main id="home" class="container">
     <section id="pure" aria-label="PURE 2025">
-      <h1>PURE 2025 — Open-Range Break Research</h1>
+      <h1>PURE 2025 — Open‑Range Break Research</h1>
       <p class="tagline">Overview video + downloadable paper.</p>
 
       <div class="meta">
@@ -63,6 +70,7 @@
 
       <div class="card">
         <div class="video-wrap" role="group" aria-label="YouTube overview video">
+          <!-- Use youtube-nocookie for better privacy -->
           <iframe 
             src="https://www.youtube-nocookie.com/embed/Mj_V6wtBjOM?si=Fvsuo8VTeJj2dmUx" 
             title="PURE 2025 — Project Overview" 
@@ -71,26 +79,16 @@
         </div>
         <div class="actions">
           <a class="btn" href="https://youtu.be/Mj_V6wtBjOM?si=Fvsuo8VTeJj2dmUx" target="_blank" rel="noopener">Watch on YouTube</a>
-
-          <!-- Direct PDF export from Google Docs -->
-          <a class="btn"
-             href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
-             download="PURE-2025.pdf">Download PDF</a>
-
-          <a class="btn"
-             href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
-             target="_blank" rel="noopener">View PDF</a>
-
-          <!-- Optional: link to the live Google Doc too -->
-          <a class="btn"
-             href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/edit?usp=sharing"
-             target="_blank" rel="noopener">View in Google Docs</a>
+          <!-- Place the PDF file in your repo root or /assets and make this href point to it. Example path below: -->
+          <a class="btn" href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf" download="PURE-2025.pdf">Download PDF</a>
+          <!-- Optional: public view link without forcing download -->
+          <a class="btn" href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf" target="_blank" rel="noopener">View PDF</a>
         </div>
       </div>
 
       <div class="card">
         <h2 style="margin:0 0 6px; font-size:18px">Abstract</h2>
-        <p style="color:var(--muted)">We refine open-range break trading by testing volatility/volume features and interactions on large intraday datasets, identifying conditions with higher expected value. Full methodology and results are in the PDF.</p>
+        <p style="color:var(--muted)">We refine open‑range break trading by testing volatility/volume features and interactions on large intraday datasets, identifying conditions with higher expected value. Full methodology and results are in the PDF.</p>
       </div>
     </section>
 
