@@ -89,19 +89,26 @@ In “A quantitative exploration of Open Range Break Trading” by James Bee and
           </iframe>
         </div>
         <div class="actions">
-  <a class="btn"
-     href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
-     target="_blank" rel="noopener">View PDF</a>
+  <div class="card">
+  <div class="video-wrap" role="group" aria-label="YouTube overview video">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/Mj_V6wtBjOM?si=Fvsuo8VTeJj2dmUx"
+      title="PURE 2025 — Project Overview"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
 
-    <section id="contact" class="card" aria-label="Contact">
-      <h2 style="margin:0 0 6px; font-size:18px">Contact</h2>
-      <p>Questions or opportunities? Email beejamesm@gmail.com
-    </section>
-  </main>
+  <!-- PDF action lives alone inside the video card -->
+  <div class="actions">
+    <a class="btn sm"
+       href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
+       target="_blank" rel="noopener">View PDF</a>
+  </div>
+</div>
 
-  <footer>
-    <div class="container">© <span id="year"></span> James. All rights reserved.</div>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<!-- Contact is a separate card (not nested in .actions) -->
+<section id="contact" class="card" aria-label="Contact">
+  <h2 style="margin:0 0 6px; font-size:18px">Contact</h2>
+  <p>Questions or opportunities? Email beejamesm@gmail.com</p>
+</section>
