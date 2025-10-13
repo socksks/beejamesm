@@ -3,55 +3,42 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>James Bee — PURE 2025</title>
-  <meta name="description" content="PURE 2025 project overview with video and downloadable PDF." />
+  <title>James Bee — Projects</title>
+  <meta name="description" content="PURE 2025 project and study productivity analysis." />
   <meta name="theme-color" content="#0f172a" />
-  <meta property="og:title" content="PURE 2025 — James Bee" />
-  <meta property="og:description" content="Watch the overview video and download the PDF write-up." />
+  <meta property="og:title" content="James Bee — Projects" />
+  <meta property="og:description" content="PURE 2025 and Study Productivity Tracking." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    /* Professional, high-contrast: white background, ALL text black */
     :root {
-      --bg:#ffffff;
-      --panel:#ffffff;
-      --section:#ffffff;
-      --text:#000000;
-      --muted:#000000;
-      --border:#e5e7eb;
-      --ring: rgba(0,0,0,.08);
+      --bg:#ffffff; --panel:#ffffff; --section:#ffffff; --text:#000000;
+      --muted:#000000; --border:#e5e7eb; --ring: rgba(0,0,0,.08);
     }
     *{box-sizing:border-box}
     html,body{height:100%}
     body{margin:0;font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:var(--bg)}
     .container{max-width:980px;margin:0 auto;padding:24px}
-
-    /* Header */
     header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
     nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
     .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#000;font-weight:700}
     .logo{width:26px;height:26px;border-radius:6px;background:#000;color:#fff;display:grid;place-items:center;font-size:16px}
     .links a{color:#000;text-decoration:none;margin-left:18px;padding:10px 6px;border-radius:6px}
     .links a:hover{background:#f6f6f6}
-
     main{padding:48px 0}
     h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 10px;color:inherit}
     h2{font-size:22px;margin:0 0 10px;color:inherit}
     p{margin:0 0 16px}
-
     .card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:16px;margin-top:18px}
-    .video-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000}
-    .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-
+    .video-wrap,.sheet-wrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000}
+    .video-wrap iframe,.sheet-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
     .meta{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 2px}
     .pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid var(--border);color:#000;background:#fff}
-
     .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
     .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid #111;padding:10px 14px;border-radius:6px;color:#000;background:#fff;font-weight:600}
     .btn:hover{background:#f3f4f6}
-    .btn.sm{padding:8px 12px;font-size:14px} /* smaller PDF button */
-
+    .btn.sm{padding:8px 12px;font-size:14px}
     footer{border-top:1px solid var(--border);color:#000;padding:24px 0;margin-top:44px;background:#fff}
   </style>
 </head>
@@ -60,12 +47,17 @@
     <div class="container">
       <nav aria-label="Primary">
         <a class="brand" href="#home"><span class="logo" aria-hidden>J</span><span>James</span></a>
-        <div class="links"><a href="#pure">PURE 2025</a><a href="#contact" class="cta">Contact</a></div>
+        <div class="links">
+          <a href="#pure">PURE 2025</a>
+          <a href="#study">Study Analytics</a>
+          <a href="#contact" class="cta">Contact</a>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="home" class="container">
+    <!-- PURE 2025 -->
     <section id="pure" aria-label="PURE 2025">
       <h1>PURE 2025 — Open-Range Break Research</h1>
       <p class="tagline">May to August of 2025</p>
@@ -73,30 +65,55 @@
       <div class="card">
         <h2 style="margin:0 0 6px; font-size:18px">Abstract</h2>
         <p style="color:var(--muted)">
-In “A quantitative exploration of Open Range Break Trading” by James Bee and Akane Fujiwara our 2025 P.U.R.E. research project sought to improve upon the Open Range Break (ORB) trading strategy outlined by Zarattini, Barbon, and Aziz (2024) in “Can Day Trading Really be Profitable?”. The purpose of our research was to refine the ORB strategy and provide insight into possible market inefficiencies by incorporating novel explanatory variables. Our process combined large-scale visual analysis of intraday stock charts with quantitative testing on an extensive dataset to identify conditions under which the ORB pattern yields higher expected value. We ultimately found several variables; particularly those related to volatility, volume dynamics, and moving average distance, that positively impact strategy performance. This paper ultimately provides us both with the foundation for further research into the field of quantitative trading and provides insight into important mechanics of how the strategies expected value shifts with respect to certain variables.</p>
+          In “A quantitative exploration of Open Range Break Trading” by James Bee and Akane Fujiwara our 2025 P.U.R.E. research project sought to improve upon the Open Range Break (ORB) trading strategy outlined by Zarattini, Barbon, and Aziz (2024) in “Can Day Trading Really be Profitable?”. The purpose of our research was to refine the ORB strategy and provide insight into possible market inefficiencies by incorporating novel explanatory variables. Our process combined large-scale visual analysis of intraday stock charts with quantitative testing on an extensive dataset to identify conditions under which the ORB pattern yields higher expected value. We ultimately found several variables; particularly those related to volatility, volume dynamics, and moving average distance, that positively impact strategy performance. This paper ultimately provides us both with the foundation for further research into the field of quantitative trading and provides insight into important mechanics of how the strategies expected value shifts with respect to certain variables.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="video-wrap" role="group" aria-label="YouTube overview video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/Mj_V6wtBjOM?si=Fvsuo8VTeJj2dmUx"
+            title="PURE 2025 — Project Overview"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="actions">
+          <a class="btn sm"
+             href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
+             target="_blank" rel="noopener">View PDF</a>
+        </div>
       </div>
     </section>
 
-    <!-- Video card -->
-    <div class="card">
-      <div class="video-wrap" role="group" aria-label="YouTube overview video">
+    <!-- Study Analytics (NEW) -->
+    <section id="study" class="card" aria-label="Study Productivity Tracking">
+      <h2 style="margin:0 0 6px; font-size:18px">Study Productivity Tracking — Sleep vs. Study Time</h2>
+      <p style="color:var(--muted);margin-top:4px">
+        Self-run analysis of study output, sleep minutes, and course effort across late September–October 2025.
+        The embedded sheet includes daily logs, production scores, and a chart exploring relationships between sleep and study time.
+      </p>
+
+      <!-- Embedded Google Sheet -->
+      <div class="sheet-wrap" role="group" aria-label="Google Sheet: Study Productivity Tracking">
+        <!-- Use /preview for a clean, read-only embed. Ensure sharing is 'Anyone with the link: Viewer'. -->
         <iframe
-          src="https://www.youtube-nocookie.com/embed/Mj_V6wtBjOM?si=Fvsuo8VTeJj2dmUx"
-          title="PURE 2025 — Project Overview"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen>
+          title="Study Productivity Tracking (Google Sheet)"
+          src="https://docs.google.com/spreadsheets/d/1YHkCxHKsnifXbDoN50WXg8LzI4wiYD2vsPEBInWxhbU/preview">
         </iframe>
       </div>
 
-      <!-- PDF action lives alone inside the video card -->
       <div class="actions">
         <a class="btn sm"
-           href="https://docs.google.com/document/d/1097m9BR830UqEMST62x6Zp9G79EaOuMfdTkO8MVIUck/export?format=pdf"
-           target="_blank" rel="noopener">View PDF</a>
+           href="https://docs.google.com/spreadsheets/d/1YHkCxHKsnifXbDoN50WXg8LzI4wiYD2vsPEBInWxhbU/view"
+           target="_blank" rel="noopener">Open Sheet</a>
+        <a class="btn sm"
+           href="https://docs.google.com/spreadsheets/d/1YHkCxHKsnifXbDoN50WXg8LzI4wiYD2vsPEBInWxhbU/export?format=pdf"
+           target="_blank" rel="noopener">Download PDF</a>
       </div>
-    </div>
+    </section>
 
-    <!-- Contact is a separate card -->
+    <!-- Contact -->
     <section id="contact" class="card" aria-label="Contact">
       <h2 style="margin:0 0 6px; font-size:18px">Contact</h2>
       <p>Questions or opportunities? Email beejamesm@gmail.com</p>
